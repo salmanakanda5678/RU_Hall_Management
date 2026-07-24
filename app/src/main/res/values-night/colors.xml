@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#1E1E1E</color> <!-- Dark background for cards -->
+    <color name="white_true">#FFFFFFFF</color>
+
+    <color name="navy">#E4C87A</color>
+    <color name="navy_deep">#000000</color>
+    <color name="navy_soft">#1D3358</color>
+    <color name="gold">#C89B3C</color>
+    <color name="gold_soft">#E4C87A</color>
+    <color name="paper">#121212</color> <!-- Dark background -->
+    <color name="ink">#F6F3EA</color> <!-- Light text -->
+    <color name="muted">#A0A0A0</color>
+    <color name="line">#2C2C2C</color>
+    <color name="green">#81C784</color>
+    <color name="green_bg">#1B2E22</color>
+    <color name="red">#E57373</color>
+    <color name="red_bg">#2E1B1B</color>
+    <color name="amber">#FFD54F</color>
+    <color name="amber_bg">#2E271B</color>
+</resources>

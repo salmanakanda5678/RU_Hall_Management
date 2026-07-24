@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Hall Management App</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string-array name="complaint_categories">
+        <item>Internet</item>
+        <item>Electricity</item>
+        <item>Water Supply</item>
+        <item>Furniture</item>
+        <item>Other</item>
+    </string-array>
+    <string-array name="room_types">
+        <item>4-Seat (General)</item>
+        <item>2-Seat (Scholarship)</item>
+        <item>Single (Merit)</item>
+    </string-array>
+</resources>

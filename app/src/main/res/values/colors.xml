@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_true">#FFFFFFFF</color>
+
+    <color name="navy">#12233F</color>
+    <color name="navy_deep">#0A1628</color>
+    <color name="navy_soft">#1D3358</color>
+    <color name="gold">#C89B3C</color>
+    <color name="gold_soft">#E4C87A</color>
+    <color name="paper">#F6F3EA</color>
+    <color name="ink">#1C1B19</color>
+    <color name="muted">#726C5E</color>
+    <color name="line">#E5DFCE</color>
+    <color name="green">#3F7D58</color>
+    <color name="green_bg">#E7F1EA</color>
+    <color name="red">#B3423F</color>
+    <color name="red_bg">#FBEAE9</color>
+    <color name="amber">#B9791F</color>
+    <color name="amber_bg">#FBF0DC</color>
+</resources>
